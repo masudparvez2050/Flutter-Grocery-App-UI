@@ -38,5 +38,5 @@ app.*.symbols
 # Obfuscation related
 app.*.map.json
 .gitignore
-config.bat
 node_modules
+.env*
